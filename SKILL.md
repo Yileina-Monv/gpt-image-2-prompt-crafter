@@ -1,9 +1,9 @@
 ---
-name: gpt-image-2-prompt-crafter
+name: gpt-image-prompter
 description: Curate, search, and adapt GPT-Image-2 image-generation prompt patterns from a bundled case library. Use when Codex needs to draft, rewrite, compare, or improve prompts for portraits, posters, product ads, UI mockups, e-commerce visuals, character sheets, image edits, storyboards, or other GPT-Image-2-style visual workflows using real examples as references.
 ---
 
-# GPT Image 2 Prompt Crafter
+# GPT Image Prompter
 
 ## Quick Start
 
