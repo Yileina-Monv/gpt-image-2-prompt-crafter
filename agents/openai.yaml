@@ -1,0 +1,4 @@
+interface:
+  display_name: "GPT Image 2 Prompt Crafter"
+  short_description: "Adapt curated GPT-Image-2 prompts."
+  default_prompt: "Find relevant GPT-Image-2 examples for my image goal, then draft a polished prompt."
